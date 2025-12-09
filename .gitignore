@@ -1,0 +1,19 @@
+# Unity
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.unityproj
+*.sln
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
